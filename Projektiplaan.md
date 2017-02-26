@@ -32,14 +32,14 @@ Vaade: külastaja vaade + avalehel nimekiri võistlustest, kuhu on registreeritu
 
 ## Punktide jaotus etappide kaupa
 
-1. etapp:
+etapp 1:
 
 * Projektiplaan (6p)
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
 * Rakenduse ülesseadmine testkeskkonda (7,2p)
 
-2. etapp:
+etapp 2:
 
 * Andmete salvestamine andmebaasi (1,4p)
 * Andmebaasi andmete esitamine (1,4p)
