@@ -83,8 +83,12 @@ Vaade: külastaja vaade + avalehel nimekiri võistlustest, kuhu on registreeritu
 4. etapi eest punkte : 14
 5. etapi eest punkte : 0
 6. etapi eest punkte : 18
-7. Funktsionaalsus (kokku 5p)
-kokku = 90.4
+Funktsionaalsus (kokku 5p)
+
+Kokku = 90.4
+
 Kuni 72p jooksvate etappide punktide eest
+
 Kokku: 162.4
+
 Jooksvalt võib kaotada max punktide jaoks kokku 12,4p
