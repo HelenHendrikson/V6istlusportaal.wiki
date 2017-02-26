@@ -49,7 +49,7 @@ etapp 2:
 * Veebilehel sisu esitamine kaardil (4,2p)
 * mitmekeelne kasutajaliides (4,2p)
 
-3. etapp:
+etapp 3:
 
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)
 * AJAX kasutamine (3,6p)
@@ -59,7 +59,7 @@ etapp 2:
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p)
 * Andmete surumine (3,6p)
 
-4. etapp:
+etapp 4:
 
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
@@ -67,11 +67,11 @@ etapp 2:
 * Leheosade hilisem laadimine (1p)
 * id-kaardiga autentimine (6p)
 
-5. etapp:
+etapp 5:
 
 * üldise funktsionaalsuse tööle saamine ja puudujääkide lappimine
 
-6. etapp:
+etapp 6:
 
 * Jõudlustestid (6p)
 * Automaattestid (6p)
