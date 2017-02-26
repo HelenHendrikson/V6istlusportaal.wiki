@@ -15,9 +15,11 @@ Saab konto kelletki, treeneri kontot otse registreerida ei saa.
 Vaade: külastaja vaade + avalehel sportlaste nimekiri. Spordiala valitud vaates lisaks külastaja vaatele “registreeri sportlane” nupp.
 Funktsionaalsus: Treener saab lisada enda alla sportlasi( otsingu mootorist). Sportlaste lisamiseks võistlustele on vaja sportlasel teha varem konto, et sportlane oleks treeneri sportlaste nimekirjas.  Peale sportlase lisamist saab teda registeerida erinevatele võistlustele (on olemas registreerimise nupp).Treener saab lisada võistlusi (nupp lisa võistlus).
  Nimekirjast sportlase peale vajutades saab näha, millistele võistlustele on ta registeerinud.
+
 Külastaja –
 Ei vaja mingit kontot.
 Vaade: avalehel on kuvatud spordialade ikoonid, spordialale klikkides avaneb vaade kus on võistluste nimekiri. Kui võistluste nimekirjast on valitud võistlus, tekib registreeritud võistlejate nimekiri ja ilmuvad ka võistluse täpsemad  andmed paremale poole. Funktsionaalsus: Saab näha võistlusi ja võistlejaid. 
+
 Sportlane –
 Peab ennast registreerima. Sportlase õigused saab ta alles siis, kui treener on ta enda õpilaseks märkinud. 
 Vaade: külastaja vaade + avalehel nimekiri võistlustest, kuhu on registreeritud. Funktsionaalsus: Saab näha võistlusi ja võistlejaid.
