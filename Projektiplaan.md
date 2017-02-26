@@ -32,40 +32,48 @@ Vaade: külastaja vaade + avalehel nimekiri võistlustest, kuhu on registreeritu
 
 1. etapp:
 
-Projektiplaan (6p)
-Rakenduse koodirepositooriumi üles seadmine (1p)
-Prototüüp (3p)
-Rakenduse ülesseadmine testkeskkonda (7,2p)
+* Projektiplaan (6p)
+* Rakenduse koodirepositooriumi üles seadmine (1p)
+* Prototüüp (3p)
+* Rakenduse ülesseadmine testkeskkonda (7,2p)
+
 2. etapp:
 
-Andmete salvestamine andmebaasi (1,4p)
-Andmebaasi andmete esitamine (1,4p)
-Agregeeritud andmete esitamine (1,4p)
-Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (4,2p)
-Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,4p)
-Veebilehel sisu esitamine kaardil (4,2p)
-mitmekeelne kasutajaliides (4,2p)
+* Andmete salvestamine andmebaasi (1,4p)
+* Andmebaasi andmete esitamine (1,4p)
+* Agregeeritud andmete esitamine (1,4p)
+* Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (4,2p)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,4p)
+* Veebilehel sisu esitamine kaardil (4,2p)
+* mitmekeelne kasutajaliides (4,2p)
+
 3. etapp:
-Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)
-AJAX kasutamine (3,6p)
-AJAX viited (bookmarks) (1,2p)
-Autoriseerimine  (3,6p)
-interaktiivne ehk rakendusesisene abiinfo (1,2p)
-Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p)
-Andmete surumine (3,6p)
+
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)
+* AJAX kasutamine (3,6p)
+* AJAX viited (bookmarks) (1,2p)
+* Autoriseerimine  (3,6p)
+* interaktiivne ehk rakendusesisene abiinfo (1,2p)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p)
+* Andmete surumine (3,6p)
+
 4. etapp:
-XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
-CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
-Pangalingi kasutamine (3p)
-Leheosade hilisem laadimine (1p)
-id-kaardiga autentimine (6p)
+
+* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
+* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
+* Pangalingi kasutamine (3p)
+* Leheosade hilisem laadimine (1p)
+* id-kaardiga autentimine (6p)
+
 5. etapp:
-üldise funktsionaalsuse tööle saamine ja puudujääkide lappimine
+
+* üldise funktsionaalsuse tööle saamine ja puudujääkide lappimine
 
 6. etapp:
-Jõudlustestid (6p)
-Automaattestid (6p)
-Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
+
+* Jõudlustestid (6p)
+* Automaattestid (6p)
+* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
 
 etapi eest punkte : 17,2
 etapi eest punkte : 18,2
