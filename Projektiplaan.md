@@ -49,7 +49,7 @@ Vaade: külastaja vaade + avalehel nimekiri võistlustest, kuhu on registreeritu
 * Veebilehel sisu esitamine kaardil (4,2p)
 * mitmekeelne kasutajaliides (4,2p)
 
-1. etapp:
+3. etapp:
 
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)
 * AJAX kasutamine (3,6p)
