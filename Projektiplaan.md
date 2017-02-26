@@ -37,10 +37,10 @@ etapp 1:
 * Projektiplaan (6p)
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
-* Rakenduse ülesseadmine testkeskkonda (7,2p)
 
 etapp 2:
 
+* Rakenduse ülesseadmine testkeskkonda (6p)
 * Andmete salvestamine andmebaasi (1,4p)
 * Andmebaasi andmete esitamine (1,4p)
 * Agregeeritud andmete esitamine (1,4p)
@@ -77,8 +77,8 @@ etapp 6:
 * Automaattestid (6p)
 * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
 
-1. etapi eest punkte : 17,2
-2. etapi eest punkte : 18,2
+1. etapi eest punkte : 10
+2. etapi eest punkte : 24,2
 3. etapi eest punkte : 18
 4. etapi eest punkte : 14
 5. etapi eest punkte : 0
@@ -89,6 +89,6 @@ Kokku = 90.4
 
 Kuni 72p jooksvate etappide punktide eest
 
-Kokku: 162.4
+Kokku: 161.2
 
 Jooksvalt võib kaotada max punktide jaoks kokku 12,4p
