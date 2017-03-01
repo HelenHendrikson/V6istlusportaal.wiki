@@ -5,7 +5,7 @@ Meie projektiks on luua spordivõistluste veebilehekülg. Seda hakkavad peamisel
 
 
  Tehnoloogiad ja kodeerimiskeeled, mida oleme otsustanud kasutada:
-PHP, HTML, JavaScript, css.
+PHP, HTML, JavaScript, css, SQL.
 Meeskonna ja rolli kirjeldus:
 Helen tegeleb front-endiga rohkem ning Heiti ja Andreas tegelevad rohkem back-endiga. Meeskonnal pole juhti. Kõik üritavad panustada võrdselt. Kui vaja saame ilmselt kokku, aga peamiselt arendame kodus.
 
