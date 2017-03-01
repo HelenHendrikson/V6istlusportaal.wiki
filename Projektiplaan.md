@@ -91,4 +91,4 @@ Kuni 72p jooksvate etappide punktide eest
 
 Kokku: 161.2
 
-Jooksvalt võib kaotada max punktide jaoks kokku 12,4p
+Jooksvalt võib kaotada max punktide jaoks kokku 11,2p
