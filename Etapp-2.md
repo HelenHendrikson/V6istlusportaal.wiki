@@ -14,3 +14,19 @@ Sql päringute fail: https://github.com/HelenHendrikson/V6istlusportaal/blob/mas
 Võistluste all näeb andmebaasis olevaid võistluseid. Kui sealt valida võistlus, siis näeb ära, millised sportlased on kuhu registreerunud (seal on kasutatud join lauset) ja agregeeritud andmetena näiadtakse, mitu võistlejat on hetkel võistlusele registreerunud. Hetkel kahjuks veel võistluseid ei saa lisada nagu ka sportlaseid võistlustele.
 
 Sql päringute fail: https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/models/Sportlaste_model.php
+
+# Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+
+Otsingu all on google mapsi kaart, kus saab zoomida.
+
+# Autentimine(Google Account)
+
+Menüü ribal on Googlega sisselogimiskoht. Hetkel aint sisselogimine ei anna midagi juurde.
+
+# Veebilehel sisu esitamine kaardil
+
+Otsingu all asub google maps, mis hetkel ei näita reaalselt veebilehe jaoks kasulikku/vajalikku kohta, aga on olemas ja toimib.
+
+# Mitmekeelne kasutajaliides
+
+Menüü riba peal on Eesti ja Suurbritannia lipud. Nendega saab keelt vahetada.
