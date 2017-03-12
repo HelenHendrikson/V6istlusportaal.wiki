@@ -4,4 +4,4 @@ Kuna meil eelmine kord oli protüübi leht lihtsalt kaustas, mitte wikis, siis s
 
 # Andmete salvestamine andmebaasi
 
-https://github.com/git/git/blob/master/README#L18
+https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/controllers/Ajutine.php#L39
