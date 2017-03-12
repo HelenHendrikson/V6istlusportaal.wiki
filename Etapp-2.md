@@ -6,3 +6,4 @@ Kuna meil eelmine kord oli protüübi leht lihtsalt kaustas, mitte wikis, siis s
 
 Andmed lähevad andmebaasi kui minna ajutisele registreerimislingile, täita ankeet, ja esitada see. Ankeedi läbimise tingumised leiab https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/controllers/Ajutine.php#L39.
 Kui ankeet on läbitud, siis lähevad andmed automaatselt andmebaasi. Seda on võimalik ka kontrollida otsingu kaudu. Otsing otsib ainult eesnimesid.
+Sql päringute fail: https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/models/Sportlaste_model.php
