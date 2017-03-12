@@ -8,3 +8,9 @@ Andmed lähevad andmebaasi kui minna ajutisele registreerimislingile, täita ank
 Kui ankeet on läbitud, siis lähevad andmed automaatselt andmebaasi. Seda on võimalik ka kontrollida otsingu kaudu. Otsing otsib ainult eesnimesid.
 
 Sql päringute fail: https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/models/Sportlaste_model.php
+
+# Andmebaasi andmete esitamine (sh. JOIN lause), Agregeeritud andmete esitamine
+
+Võistluste all näeb andmebaasis olevaid võistluseid. Kui sealt valida võistlus, siis näeb ära, millised sportlased on kuhu registreerunud (seal on kasutatud join lauset) ja agregeeritud andmetena näiadtakse, mitu võistlejat on hetkel võistlusele registreerunud. Hetkel kahjuks veel võistluseid ei saa lisada nagu ka sportlaseid võistlustele.
+
+Sql päringute fail: https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/models/Sportlaste_model.php
