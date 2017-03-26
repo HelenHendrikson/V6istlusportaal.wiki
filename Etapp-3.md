@@ -19,9 +19,6 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/infoAboutC
 ## 2.5 Veebilehe sisu esitamine kaardil
  Seekord custom marker (parking icon) lisatud ja asukoha markeri peale klikides toimub zoom in
 
-## 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust ???
-
-
 ## 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
 
 ## 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) ???
