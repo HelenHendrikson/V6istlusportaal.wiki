@@ -9,6 +9,7 @@ Spordialade pildid avalehel kuvatakse hiljem.
 
 ## 1.7 AJAX viited (bookmarks)
 Kui avalehelt vajutada vibulaskmise pildi peale (see hetkel ainus ala, mille kohta andmebaasis võistlused olemas), siis sealt saab valida võistlust ja vajutada nuppu näita võistlust. Selle tulemusela muudetakse ajaxiga lehte ja ka url uueneb. Uuenenud url saab ka sõbrale saata ja edasi-tagasi nupud muudavad kenasti url-i ja lehe sisu.
+https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/infoAboutCompetition.js#L42.
 
 ## 2.4 AJAX
 Kui avalehelt vajutada vibulaskmise pildi peale (see hetkel ainus ala, mille kohta andmebaasis võistlused olemas), siis sealt saab valida võistlust ja vajutada nuppu näita võistlust. Selle tulemusela muudetakse ajaxiga lehte ja ka url uueneb. Uuenenud url saab ka sõbrale saata ja edasi-tagasi nupud muudavad kenasti url-i ja lehe sisu.
