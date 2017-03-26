@@ -26,3 +26,6 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/registreer
 
 ## 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 Kui logida googlega sisse, siis ei kuvata kasutajale tavalist sisselogmisnuppu ja tekib googlest välja logimise nupp.
+
+## 3.2 Rakenduse ülesseadmine testkeskkonda
+Kuna me avastasime, et me oleme unustanud selle eelnevalt esitada, siis paneme selle siia. Äkki saaks selle eest punktid 2. etapi alla, kuna meil ununes see märkimata ja eelmise etapi tehtud võtteid poleks ilma selleta saanud tegelikult esitada?
