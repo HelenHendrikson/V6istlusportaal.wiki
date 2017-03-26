@@ -3,6 +3,7 @@ Javascriptiga muudetakse nt sisselogimine rgistreerimiseks, registreerimisel ant
 
 ## 1.5 Leheosade hilisem laadimine
 Spordialade pildid avalehel kuvatakse hiljem.
+https://github.com/HelenHendrikson/V6istlusportaal/blob/5e2163546fbd7d0bd3fc93878b3e88e2b6d45ae6/app/js/PiltideHilisemLaadimine.js
 
 ## 1.6 Interaktiivne abiinfo 
 (Logi sisse nupul ja registreerimise input väljadel)
