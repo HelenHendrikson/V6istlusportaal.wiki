@@ -22,5 +22,5 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/infoAboutC
 
 ## 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
 
-## 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) ???
+## 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
