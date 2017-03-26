@@ -1,16 +1,17 @@
 ## 1.4 JavaScriptiga lehe muutmine
 
+
 ## 1.5 Leheosade hilisem laadimine
 Spordialade pildid avalehel kuvatakse hiljem.
 
 ## 1.6 Interaktiivne abiinfo 
 (Logi sisse nupul ja registreerimise input väljadel)
 
-## 1.8 Meldimine (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) ???
-
 ## 1.7 AJAX viited (bookmarks)
+Kui avalehelt vajutada vibulaskmise pildi peale (see hetkel ainus ala, mille kohta andmebaasis võistlused olemas), siis sealt saab valida võistlust ja vajutada nuppu näita võistlust. Selle tulemusela muudetakse ajaxiga lehte ja ka url uueneb. Uuenenud url saab ka sõbrale saata ja edasi-tagasi nupud muudavad kenasti url-i ja lehe sisu.
 
 ## 2.4 AJAX
+Kui avalehelt vajutada vibulaskmise pildi peale (see hetkel ainus ala, mille kohta andmebaasis võistlused olemas), siis sealt saab valida võistlust ja vajutada nuppu näita võistlust. Selle tulemusela muudetakse ajaxiga lehte ja ka url uueneb. Uuenenud url saab ka sõbrale saata ja edasi-tagasi nupud muudavad kenasti url-i ja lehe sisu.
 
 ## 2.5 Veebilehe sisu esitamine kaardil
  Seekord custom marker (parking icon) lisatud ja asukoha markeri peale klikides toimub zoom in
