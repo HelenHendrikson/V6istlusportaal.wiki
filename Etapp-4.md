@@ -7,6 +7,8 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/v
 ## 2.2 Pangalink
 https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/annetused.php
 https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/receive.php
+https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/makseKatkestatud.php
+
 
 ## 2.6 Võrguühendusete kasutatav vähemalt osa funktsionaalsusest
 
