@@ -8,6 +8,8 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/v
 https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/annetused.php
 https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/receive.php
 
+## 2.6 Võrguühendusete kasutatav vähemalt osa funktsionaalsusest
+
 ## 2.9 Autoriseerimine
 
 ## 3.1 Autentimine ID-kaardiga
