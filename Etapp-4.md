@@ -1,8 +1,7 @@
 ## 1.9 Meldimine
 
 ## 1.10 CDN-failide test
-https://github.com/HelenHendrikson/V6istlusportaal/commit/440c86f9c0a93c4f4185a362d0de5feb49fc669a
-
+https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/menu.php  (read 28-33)
 ## 2.1 Andmete surumine
 
 ## 2.2 Pangalink
