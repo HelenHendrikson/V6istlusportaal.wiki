@@ -16,6 +16,9 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/v
 
 ## 2.6 Võrguühendusete kasutatav vähemalt osa funktsionaalsusest
 
+Olla võib ükskõik mis lehel enne interneti ära võtmist. Seejärel vajutad sisselogimisnuppu, sinna sisestada sisselogimisandmed. Pärast logi sisse vajutamist võib selle kinni panna ja proovida mõnele muule lehele minna. Interneti tagasi naastest uuesti lehe laadimisel peaksite olema sisse logitud.
+https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/logging_in.js SessionStoragega seotud osa.
+
 ## 2.9 Autoriseerimine
 
 ## 3.1 Autentimine ID-kaardiga
