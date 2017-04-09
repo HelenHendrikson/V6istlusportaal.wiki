@@ -6,6 +6,7 @@ https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/v
 
 ## 2.1 Andmete surumine
 Kui võistluste vaates, mingit võistlust vaadata ja sellel ajal keegi teine peaks võikseljaid samal ajal lisama, siis ilmuvad uued osalejad midagi vajutamata. Hetkel saab osalejaid lisada ainult otse andmebaasist.
+https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/infoAboutCompetition.jsL2
 
 ## 2.2 Pangalink
 https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/application/views/annetused.php
