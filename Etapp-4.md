@@ -20,9 +20,6 @@ Olla võib ükskõik mis lehel enne interneti ära võtmist. Seejärel vajutad s
 https://github.com/HelenHendrikson/V6istlusportaal/blob/master/app/js/logging_in.js SessionStoragega seotud osa.
 
 ## 2.9 Autoriseerimine
-
-## 3.1 Autentimine ID-kaardiga
-
-
+Võimalus sisse logida. Registreerimisel sa saad endale sportlase konto, mis hetkel ei anna mitte mingit boonust. Teistsugune funktsionaalsus on natuke treeneri kontol ja treeneriks saab määrata kasutajat andmebaasis eraldi. Hetkel on üks näidistreeneri konto kasutajanimega: "vibutreener" ja parooliga: "parool". Kui treenerina sisse logides, siis tekib menüüsse juurde otsingu võimalus. Sealt saab hetkel otsida andmebaasi olevaid inimesi eesnime pidi. Edaspidi peaks sealt saama otsida kasutajanime järgi ja sealt peaks hakkama saama treeneri kontot siduda sportlaste omadega.
 
 
