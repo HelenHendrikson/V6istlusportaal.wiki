@@ -1,7 +1,7 @@
 ### Testime järgnevaid funktsionaalsusi:
 
 * Sisselogimine / välja logimine
-* 
+* Registreerimine
 * treener saab otsida kasutajaid nimepidi
 * treener saab lisada leitud kasutajaid enda sportlaste alla
 * treener saab lisada enda ala võistlusi
