@@ -7,5 +7,5 @@
 * treener saab lisada enda ala võistlusi
 * administraator saab lisada kõikidele aladele võistlusi 
 * treener, sportlane, külaline ja andministaator saavad vaadata, kes on võistlustele registreerunud (Vaata võistlust)
-* treener saab registreerida valitud võistlusele oma ala sportlasi --- veel poolik
+* treener saab registreerida valitud võistlusele oma ala sportlasi 
 * administraator saab eemaldada võistlusi
