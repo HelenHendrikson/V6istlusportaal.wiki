@@ -2,7 +2,7 @@
 
 * Sisselogimine / välja logimine
 * Registreerimine
-* treener saab otsida kasutajaid nimepidi
+* treener saab otsida kasutajaid kasutajanime järgi
 * treener saab lisada leitud kasutajaid enda sportlaste alla
 * treener saab lisada enda ala võistlusi
 * administraator saab lisada kõikidele aladele võistlusi 
