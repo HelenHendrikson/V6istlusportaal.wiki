@@ -7,7 +7,7 @@ parool: treener
 Andministraatori testkasutajanimi: admin,
 parool: parool
 
-Sportlase testkasutaja:    ,parool:
+Sportlase testkasutaja: kasutaja345   ,parool: aavosepp
 
 
 
