@@ -4,9 +4,11 @@ Lisasime andmebaasi nii sportlasi kui ka treenereid. Igal alal peaks olemas olem
 Treeneri testkasutaja: vibutreener
 parool: treener
 
-Andministraatori testkasutaja:
+Andministraatori testkasutaja: admin
+parool: parool
 
 Sportlase testkasutaja:
+
 
 
 ## Keelevahetuse parandamine ja täiendamine
